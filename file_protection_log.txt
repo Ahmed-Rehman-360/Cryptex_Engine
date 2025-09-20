@@ -1,0 +1,45 @@
+=== File Protection Activity Log ===
+Log created: 2025-06-17 22:03:37
+==================================================
+
+[2025-06-17 22:03:48] PROTECTION_ADDED - ToProtect.pdf
+  Size: 3.7 MB
+  Status: SUCCESS
+  Path: D:\Semester 4\Information Security\Labs\2nd Project\ToProtect.pdf
+--------------------------------------------------
+
+[2025-06-17 22:04:34] PROTECTION_REMOVED - ToProtect.pdf
+  Size: 3.7 MB
+  Status: SUCCESS
+  Path: D:\Semester 4\Information Security\Labs\2nd Project\ToProtect.pdf
+--------------------------------------------------
+
+[2025-06-18 12:10:44] PROTECTION_ADDED - ToProtect.pdf
+  Size: 3.7 MB
+  Status: SUCCESS
+  Path: D:\Semester 4\Information Security\Labs\2nd Project\Final_Code\ToProtect.pdf
+--------------------------------------------------
+
+[2025-06-18 12:26:49] PROTECTION_REMOVED - ToProtect.pdf
+  Size: 3.7 MB
+  Status: SUCCESS
+  Path: D:\Semester 4\Information Security\Labs\2nd Project\Final_Code\ToProtect.pdf
+--------------------------------------------------
+
+[2025-06-18 12:34:13] PASSWORD_VALIDATION_FAILED - ToProtect.pdf
+  Status: VALIDATION_ERROR
+  Path: D:\Semester 4\Information Security\Labs\2nd Project\Final_Code\ToProtect.pdf
+--------------------------------------------------
+
+[2025-06-18 12:34:20] PROTECTION_ADDED - ToProtect.pdf
+  Size: 3.7 MB
+  Status: SUCCESS
+  Path: D:\Semester 4\Information Security\Labs\2nd Project\Final_Code\ToProtect.pdf
+--------------------------------------------------
+
+[2025-06-18 12:34:23] PROTECTION_REMOVED - ToProtect.pdf
+  Size: 3.7 MB
+  Status: SUCCESS
+  Path: D:\Semester 4\Information Security\Labs\2nd Project\Final_Code\ToProtect.pdf
+--------------------------------------------------
+

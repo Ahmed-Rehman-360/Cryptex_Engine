@@ -1,0 +1,59 @@
+[
+  {
+    "timestamp": "2025-06-17T22:03:48.316525",
+    "action": "PROTECTION_ADDED",
+    "file_path": "D:\\Semester 4\\Information Security\\Labs\\2nd Project\\ToProtect.pdf",
+    "file_name": "ToProtect.pdf",
+    "file_size": 3881239,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2025-06-17T22:04:34.276911",
+    "action": "PROTECTION_REMOVED",
+    "file_path": "D:\\Semester 4\\Information Security\\Labs\\2nd Project\\ToProtect.pdf",
+    "file_name": "ToProtect.pdf",
+    "file_size": 3881239,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2025-06-18T12:10:44.944376",
+    "action": "PROTECTION_ADDED",
+    "file_path": "D:\\Semester 4\\Information Security\\Labs\\2nd Project\\Final_Code\\ToProtect.pdf",
+    "file_name": "ToProtect.pdf",
+    "file_size": 3881239,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2025-06-18T12:26:49.197432",
+    "action": "PROTECTION_REMOVED",
+    "file_path": "D:\\Semester 4\\Information Security\\Labs\\2nd Project\\Final_Code\\ToProtect.pdf",
+    "file_name": "ToProtect.pdf",
+    "file_size": 3881239,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2025-06-18T12:34:13.109305",
+    "action": "PASSWORD_VALIDATION_FAILED",
+    "file_path": "D:\\Semester 4\\Information Security\\Labs\\2nd Project\\Final_Code\\ToProtect.pdf",
+    "file_name": "ToProtect.pdf",
+    "password_length": 3,
+    "required_length": 2,
+    "status": "VALIDATION_ERROR"
+  },
+  {
+    "timestamp": "2025-06-18T12:34:20.910434",
+    "action": "PROTECTION_ADDED",
+    "file_path": "D:\\Semester 4\\Information Security\\Labs\\2nd Project\\Final_Code\\ToProtect.pdf",
+    "file_name": "ToProtect.pdf",
+    "file_size": 3881239,
+    "status": "SUCCESS"
+  },
+  {
+    "timestamp": "2025-06-18T12:34:23.938816",
+    "action": "PROTECTION_REMOVED",
+    "file_path": "D:\\Semester 4\\Information Security\\Labs\\2nd Project\\Final_Code\\ToProtect.pdf",
+    "file_name": "ToProtect.pdf",
+    "file_size": 3881239,
+    "status": "SUCCESS"
+  }
+]
